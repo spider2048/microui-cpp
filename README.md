@@ -69,6 +69,21 @@ cd benchmark
 ./run.sh
 ```
 
+A demo-mode run produced the following averages from `summarize.py`. Ratios are
+microui++/microui, so values below 1 mean fewer events for the C++ port:
+
+```text
+[demo]
+event                           microui          microui++      ratio
+task-clock:u                    1010.27             991.73      0.982
+cycles:u                  3902560622.00      3851002053.33      0.987
+instructions:u            9810611231.33      9707866956.67      0.990
+branches:u                 476654182.00       457042992.67      0.959
+branch-misses:u              5654750.33         5635744.67      0.997
+cache-references:u          13986537.67        14183945.67      1.014
+cache-misses:u               3991848.33         4025644.67      1.008
+```
+
 See `benchmark/README.md` for fixed-frame and CPU-affinity options. The harness commits
 its scripts and Meson definitions, but generated upstream checkouts, downloaded SDL2
 sources and result CSVs are ignored.
