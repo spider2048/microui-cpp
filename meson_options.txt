@@ -1,0 +1,13 @@
+option(
+  'tests',
+  type: 'boolean',
+  value: true,
+  description: 'Build the microuicpp tests',
+)
+
+option(
+  'examples',
+  type: 'feature',
+  value: 'auto',
+  description: 'Build the SDL2 microui demo when SDL2 and OpenGL are available',
+)

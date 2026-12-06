@@ -1,0 +1,7 @@
+.build/
+.deps/
+.results/
+subprojects/SDL2-*/
+subprojects/packagecache
+subprojects/sdl2.wrap
+.wraplock

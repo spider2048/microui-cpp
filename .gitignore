@@ -1,0 +1,22 @@
+# Meson / CMake build directories
+/builddir/
+/build/
+/examples/builddir/
+
+# Benchmark harness working directories
+/benchmark/.build/
+/benchmark/.deps/
+/benchmark/.results/
+
+# Meson wrap downloads and lock files
+/subprojects/packagecache/
+/subprojects/SDL2-*/
+/subprojects/.wraplock
+/benchmark/subprojects/.wraplock
+/subprojects/*/build/
+
+# Local editor state
+/.vscode/
+
+# Local caches
+/.cache/
